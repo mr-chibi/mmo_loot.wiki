@@ -1,12 +1,11 @@
+<h1>Setup</h1>
 <ul>
 <li><b>/team join mmo_admin @s</b></li>
 <li><b>/trigger mmo_blocks</b> - (Standing ontop certain blocks such as, "Ores" and "logs") with glow green particles.</li>
 </ul>
 
+<h2>Minecraft Respawnable: "Logs"</h2>
 <table width="100%">
-<tr>
-<th>Minecraft Respawnable: "Logs"</th></tr>
-
 <tr>
 <td>minecraft:oak_log</td></tr>
 
@@ -26,10 +25,8 @@
 <td>minecraft:dark_oak_log</td></tr>
 </table>
 
+<h2>Minecraft Respawnable: "Ores"</h2>
 <table width="100%">
-<tr>
-<th>Minecraft Respawnable: "Ores"</th></tr>
-
 <tr>
 <td>minecraft:coal_ore</td></tr>
 
