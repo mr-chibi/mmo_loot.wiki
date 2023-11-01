@@ -11,8 +11,11 @@ Exit admin mode do following: **/team leave @s**
 
 * For more additional information visit this [[page]](https://github.com/mr-chibi/mmo_loot/wiki/Commands#admin-commands-adding-loot-tables).
 
-## Setting Respawning Blocks/Loot Commands:
-* **/trigger mmo_respawn_block** - Respawns Block player is looking at.
+## Setting Respawning Blocks Commands:
+> For block auto respawn list please refer to this [[page]](https://github.com/mr-chibi/mmo_loot/wiki/Respawnable-Blocks-List) for more information.
+* **/trigger mmo_respawn_block** - Respawns Block player is looking using auto respawn block list.
+
+## Setting Respawning Loot Commands:
 * **/trigger mmo_respawn_loot** - Places respawnable loot table in a barrel/chest.
 
 ## Setting Cooldowns Commands:
