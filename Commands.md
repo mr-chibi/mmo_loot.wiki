@@ -3,8 +3,8 @@
 Exit admin mode do following: **/team leave @s**
 
 ## Admin Commands Respawn Loot Block:
-> With respawnable loot place a barrel and do following commands below:
-* **/trigger mmo_respawn_loot** - Places respawnable loot table in a barrel.
+> With respawnable loot place a barrel/chest and do following commands below:
+* **/trigger mmo_respawn_loot** - Places respawnable loot table in a barrel/chest.
 
 > Right click barrel while in Admin mode, **menu below will display loot you can edit**.
 * [1] | [2] | [3] | [4] | [5] | [6] | [7] 
