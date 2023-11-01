@@ -1,5 +1,6 @@
 # Mr_Chibi's MMO Loot
 Addon to Mr_Chibi'sMMO datapack. Works great with single player & Multiplayer Friendly! Players can obtain custom loot or auto generated blocks.
+You can create your own **custom loot tables without having to code them** in via game files and data can be saved using **Copy** command.
 
 ## What Unique Features does pack offer?
 * Respawnable **[Chests/Barrel]** Loot that admins can "**create**", "**modify**", "**copy**", "**paste**", & "**remove**".
