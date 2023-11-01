@@ -31,5 +31,5 @@ Exit admin mode do following: **/team leave @s**
 ## Admin Commands Copy, Paste, and Remove:
 > Feature for adding easier ways to add more features without having retype all the code.
 * **mmo_respawn_copy** - Copies block data and puts on piece of paper.
-* **mmo_respawn_paste** - When player holding paper in main hand and toggles command looking at block will update data after block broken. 
+* **mmo_respawn_paste** - When player holding paper in main hand and toggles command looking at **block will update data after block is broken**. 
 * **mmo_respawn_remove** - Removes Respawnable Loot/Block. 
