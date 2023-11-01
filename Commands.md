@@ -4,6 +4,7 @@ Exit admin mode do following: **/team leave @s**
 
 ## Admin Commands Respawn Block:
 * **/trigger mmo_respawn_block** - Respawns Block player is looking at.
+* For block auto respawn list please refer to this [[page]](https://github.com/mr-chibi/mmo_loot/wiki/Respawnable-Blocks-List) for more information.
 
 ## Admin Commands Respawn Loot Block:
 > With respawnable loot place a [Chest/Barrel] and do following commands below:
