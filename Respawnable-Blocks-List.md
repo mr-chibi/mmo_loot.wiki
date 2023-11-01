@@ -1,4 +1,5 @@
-List provides what blocks will respawn using the **/trigger mmo_respawn_block** command.
+Place a block down from this list and use the **/trigger mmo_respawn_block** Command.
+> List provides what blocks will respawn using the **/trigger mmo_respawn_block** command.
 
 <table width="100%" cellpadding="2" border="1">
 <tr>
