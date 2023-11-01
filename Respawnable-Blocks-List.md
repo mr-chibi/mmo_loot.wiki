@@ -1,3 +1,5 @@
+List provides what blocks will respawn using the **/trigger mmo_respawn_block** command.
+
 <table width="100%" cellpadding="2" border="1">
 <tr>
 <th align="left" colspan="1">Logs:</th></tr>
